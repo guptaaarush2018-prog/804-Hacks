@@ -1,18 +1,24 @@
 # Wattson
 
-**Every home, part of a smarter city.** Built at 804 Hacks (Richmond, VA) for Track 2: Build a Sustainable Future.
+**[Open the demo →](https://guptaaarush2018-prog.github.io/804-Hacks/)**
 
-Snap a photo of an electric, water or gas bill, or a grocery receipt. Wattson's AI reads it **on your own computer**, so your bills never leave the device. Then it shows:
+Utility bills are full of useful numbers that nobody reads. Wattson reads them for you. Take a photo of an electric, water or gas bill, or a grocery receipt, and it tells you how you compare with similar homes and which fixes would save you the most money.
 
-- **Resource Score:** energy, water and food, compared with a typical home of your size (and Richmond's typical water customer for Richmond ZIP codes)
-- **Small business mode:** reads demand charges from business electric bills, scores how evenly power is used (load factor), and prices fixes with Dominion's GS-2 demand rates
-- **Fixes ranked by dollars saved:** the biggest ones calculated from your bill's own numbers and rate
-- **What's next and Your routine:** one-click calendar reminders for fixes, and a weekly appliance schedule built from your habits
-- **Pantry alerts:** what spoils first, with a meal idea that uses it
-- **History:** a monthly trend chart, so you can see whether fixes worked
-- **Ask Wattson:** a private AI assistant that knows the app and your own numbers
-- **Grid Sync:** the cleanest, cheapest hours to run big appliances
-- **Wattson City:** opt in, and your block's anonymous totals join a city map of leaks, grid strain and food waste, with recommended projects
+The AI runs **on your own computer**, so your bills never leave it.
+
+Built at 804 Hacks in Richmond, VA, for the "Build a Sustainable Future" track.
+
+## What you get
+
+- **A Resource Score** for energy, water and food, compared with a typical home your size
+- **Fixes ranked by dollars saved**, with the biggest ones worked out from your own bill and rate
+- **Reminders and a weekly routine**, so the fixes actually happen
+- **Pantry alerts** for food about to spoil, with a meal idea that uses it
+- **A history chart** to see whether any of it worked
+- **Ask Wattson**, a private assistant that knows your numbers
+- **Grid Sync**, which suggests cleaner, cheaper hours to run big appliances
+- **Wattson City**, an opt-in map of anonymous block totals that shows leaks, grid strain and food waste
+- **A small business mode** that reads demand charges and scores how evenly you use power
 
 ## Run it
 
@@ -26,9 +32,11 @@ Snap a photo of an electric, water or gas bill, or a grocery receipt. Wattson's 
    python3 -m http.server 8804
    ```
 
-The header shows **AI on this laptop** when the model is ready. Without Ollama, the sample bills, History demo, Grid Sync, Wattson City and Impact all still work.
+You'll see **AI on this laptop** in the header when the model is ready. If you skip Ollama, the sample bills, History demo, Grid Sync, Wattson City and Impact all still work.
 
 ## What's real and what's simulated
+
+This was a hackathon project, so some of the city-wide data is made up for the demo:
 
 | Real | Simulated for the demo |
 |---|---|
