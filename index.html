@@ -1566,7 +1566,7 @@ function renderGrid() {
 
   // Callout (built with textContent)
   const c = $("#gridCallout");
-  c.replaceChildren(`Run your ${selected.name.toLowerCase()} at `, el("em", {}, hourLabel(start)), `. The grid is ${Math.round(avg)}% clean then, vs ${Math.round(peakAvg)}% at ${hourLabel(selected.peak)}.`);
+  c.replaceChildren(`Run your ${selected.name.replace(/^(?!EV)\w/, (c) => c.toLowerCase())} at `, el("em", {}, hourLabel(start)), `. The grid is ${Math.round(avg)}% clean then, vs ${Math.round(peakAvg)}% at ${hourLabel(selected.peak)}.`);
   $("#gridStats").replaceChildren(
     el("div", {}, el("b", {}, money(Math.max(0, costPeak - costBest) * 3 * 52)), el("span", {}, "saved a year (3× a week)")),
     el("div", {}, el("b", {}, fmt(co2Saved, 1) + " kg"), el("span", {}, "less CO₂ each run")),
