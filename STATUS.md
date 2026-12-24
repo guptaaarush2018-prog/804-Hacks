@@ -22,7 +22,6 @@ Wattson, a hackathon project from 804 Hacks (Richmond, VA). You photograph an el
 ## Unfinished
 - Demand-charge misread on the business bill (mitigated in the app, not fixed in the model).
 - Real receipt photos aren't in the repo, so the full eval can't be reproduced from a clean clone.
-- No automated tests besides the eval. `CLAUDE.md` is empty.
-
+- No automated tests besides the eval.
 ## Uncommitted files
 - `index.html`: yours, left alone. The Grid Sync callout now lowercases only the first letter of the appliance name, so "EV charger" keeps its capitals.
