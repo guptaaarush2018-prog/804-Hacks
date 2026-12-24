@@ -2,6 +2,10 @@
 
 **[Open the demo →](https://guptaaarush2018-prog.github.io/804-Hacks/)**
 
+![Wattson after scanning the sample electric bill: a Resource Score of 51 and fixes ranked by yearly savings](docs/screenshot-scan.png)
+
+*Shown with the built-in sample bill, not real household data.*
+
 Utility bills are full of useful numbers that nobody reads. Wattson reads them for you. Take a photo of an electric, water or gas bill, or a grocery receipt, and it tells you how you compare with similar homes and which fixes would save you the most money.
 
 The AI runs **on your own computer**, so your bills never leave it.
